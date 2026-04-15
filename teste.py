@@ -1,5 +1,5 @@
 import streamlit as st
 
-st.image("teste.png")
-st.write("Site Lattes")
-st.link_button("Acessar", "http://lattes.cnpq.br/4494611683890258")
+st.image("Cerejeira.png")
+st.write("Site Letiícia 🌸")
+st.link_button("Acessar", "https://www.westwing.com.br/guiar/flor-de-cerejeira/")
